@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Course Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Course Registration System</h2>
+
+<form id="registrationForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="matric" placeholder="Matric Number" required>
+    <input type="text" id="department" placeholder="Department" required>
+
+    <label>Select Courses:</label><br>
+    <input type="checkbox" value="CSC 201"> CSC 201<br>
+    <input type="checkbox" value="MTH 201"> MTH 201<br>
+    <input type="checkbox" value="SEN 201"> SEN 201<br>
+    <input type="checkbox" value="COS 201"> COS 201<br>
+    <input type="checkbox" value="GST 211"> GST 211<br><br>
+
+    <button type="submit">Register</button>
+</form>
+
+<h3>Registered Students</h3>
+<ul id="studentList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
